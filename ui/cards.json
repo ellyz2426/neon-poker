@@ -1,0 +1,175 @@
+{
+  "element": {
+    "sourceTag": "container",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "YOUR HAND"
+            ],
+            "properties": {
+              "fontsize": "7",
+              "color": "#00ffff88"
+            },
+            "dataUid": "uid-3"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "--"
+                ],
+                "properties": {
+                  "name": "card1",
+                  "fontsize": "14",
+                  "fontweight": "bold",
+                  "color": "#ffffff",
+                  "backgroundcolor": "#111122",
+                  "padding": "4",
+                  "borderradius": "4",
+                  "bordercolor": "#00ffff66",
+                  "borderwidth": "1"
+                },
+                "dataUid": "uid-5"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "--"
+                ],
+                "properties": {
+                  "name": "card2",
+                  "fontsize": "14",
+                  "fontweight": "bold",
+                  "color": "#ffffff",
+                  "backgroundcolor": "#111122",
+                  "padding": "4",
+                  "borderradius": "4",
+                  "bordercolor": "#00ffff66",
+                  "borderwidth": "1"
+                },
+                "dataUid": "uid-6"
+              }
+            ],
+            "properties": {
+              "flexdirection": "row",
+              "gap": "4"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [],
+            "properties": {
+              "name": "hand-name",
+              "fontsize": "8",
+              "color": "#ffcc00"
+            },
+            "dataUid": "uid-7"
+          }
+        ],
+        "properties": {
+          "flexdirection": "column",
+          "alignitems": "center",
+          "gap": "2"
+        },
+        "dataUid": "uid-2"
+      }
+    ],
+    "properties": {
+      "flexdirection": "row",
+      "gap": "6",
+      "padding": "6",
+      "backgroundcolor": "#000a0fbb",
+      "borderradius": "6",
+      "bordercolor": "#00ffff44",
+      "borderwidth": "1"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 9,
+        "column": 12
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 14
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 4
+      },
+      "end": {
+        "line": 2,
+        "column": 57
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 4
+      },
+      "end": {
+        "line": 6,
+        "column": 16
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 6
+      },
+      "end": {
+        "line": 4,
+        "column": 177
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 6
+      },
+      "end": {
+        "line": 5,
+        "column": 177
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 7,
+        "column": 4
+      },
+      "end": {
+        "line": 7,
+        "column": 63
+      }
+    }
+  }
+}
