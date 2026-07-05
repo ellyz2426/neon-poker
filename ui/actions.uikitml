@@ -1,0 +1,9 @@
+<container flexDirection="column" gap="4" padding="8" backgroundColor="#000a0fcc" borderRadius="6" borderColor="#00ffff44" borderWidth="1">
+  <container flexDirection="row" gap="4">
+    <text name="btn-fold" fontSize="11" color="#ff4444" backgroundColor="#ff444422" padding="6" borderRadius="4" borderColor="#ff444466" borderWidth="1" cursor="pointer">FOLD [F]</text>
+    <text name="btn-check" fontSize="11" color="#33ff33" backgroundColor="#33ff3322" padding="6" borderRadius="4" borderColor="#33ff3366" borderWidth="1" cursor="pointer">CHECK [C]</text>
+    <text name="btn-call" fontSize="11" color="#00ccff" backgroundColor="#00ccff22" padding="6" borderRadius="4" borderColor="#00ccff66" borderWidth="1" cursor="pointer"><text name="call-label">CALL</text></text>
+    <text name="btn-raise" fontSize="11" color="#ffaa00" backgroundColor="#ffaa0022" padding="6" borderRadius="4" borderColor="#ffaa0066" borderWidth="1" cursor="pointer"><text name="raise-label">RAISE</text></text>
+    <text name="btn-allin" fontSize="11" color="#ff33ff" backgroundColor="#ff33ff22" padding="6" borderRadius="4" borderColor="#ff33ff66" borderWidth="1" cursor="pointer"><text name="allin-label">ALL-IN</text></text>
+  </container>
+</container>

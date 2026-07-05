@@ -1,0 +1,17 @@
+<container flexDirection="column" alignItems="center" gap="4" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#ffaa0044" borderWidth="1">
+  <text fontSize="16" fontWeight="bold" color="#ffaa00">ACHIEVEMENTS</text>
+  <text name="ach-count" fontSize="10" color="#ffcc00">0/40</text>
+  <container flexDirection="column" gap="2">
+    <text name="ach-0" fontSize="8" color="#cccccc"></text>
+    <text name="ach-1" fontSize="8" color="#cccccc"></text>
+    <text name="ach-2" fontSize="8" color="#cccccc"></text>
+    <text name="ach-3" fontSize="8" color="#cccccc"></text>
+    <text name="ach-4" fontSize="8" color="#cccccc"></text>
+    <text name="ach-5" fontSize="8" color="#cccccc"></text>
+    <text name="ach-6" fontSize="8" color="#cccccc"></text>
+    <text name="ach-7" fontSize="8" color="#cccccc"></text>
+    <text name="ach-8" fontSize="8" color="#cccccc"></text>
+    <text name="ach-9" fontSize="8" color="#cccccc"></text>
+  </container>
+  <text name="btn-ach-back" fontSize="10" color="#ff666688" backgroundColor="#ff666622" padding="4" borderRadius="4" cursor="pointer">BACK</text>
+</container>

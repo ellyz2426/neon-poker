@@ -1,0 +1,18 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#aaaaaa44" borderWidth="1">
+  <text fontSize="16" fontWeight="bold" color="#aaaaaa">SETTINGS</text>
+  <container flexDirection="column" gap="4">
+    <container flexDirection="row" gap="4" alignItems="center">
+      <text name="sfx-status" fontSize="10" color="#cccccc">SFX: ON</text>
+      <text name="btn-sfx-toggle" fontSize="10" color="#00ffff" backgroundColor="#00ffff22" padding="4" borderRadius="4" cursor="pointer">TOGGLE</text>
+    </container>
+    <container flexDirection="row" gap="4" alignItems="center">
+      <text name="music-status" fontSize="10" color="#cccccc">Music: ON</text>
+      <text name="btn-music-toggle" fontSize="10" color="#00ffff" backgroundColor="#00ffff22" padding="4" borderRadius="4" cursor="pointer">TOGGLE</text>
+    </container>
+    <container flexDirection="row" gap="4" alignItems="center">
+      <text name="theme-name" fontSize="10" color="#cccccc">Theme: Neon Holodeck</text>
+      <text name="btn-theme-next" fontSize="10" color="#ffaa00" backgroundColor="#ffaa0022" padding="4" borderRadius="4" cursor="pointer">NEXT</text>
+    </container>
+  </container>
+  <text name="btn-settings-back" fontSize="10" color="#ff666688" backgroundColor="#ff666622" padding="4" borderRadius="4" cursor="pointer">BACK</text>
+</container>

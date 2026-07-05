@@ -1,0 +1,20 @@
+<container flexDirection="column" alignItems="center" gap="4" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#8888ff44" borderWidth="1">
+  <text fontSize="16" fontWeight="bold" color="#8888ff">HOW TO PLAY</text>
+  <container flexDirection="column" gap="3">
+    <text fontSize="9" color="#cccccc">Texas Hold'em Poker</text>
+    <text fontSize="8" color="#aaaaaa">You get 2 hole cards. 5 community cards</text>
+    <text fontSize="8" color="#aaaaaa">are dealt face up on the table.</text>
+    <text fontSize="8" color="#aaaaaa">Make the best 5-card hand to win.</text>
+    <text fontSize="9" color="#ffcc00" marginTop="4">CONTROLS</text>
+    <text fontSize="8" color="#aaaaaa">[F] Fold  [C] Check/Call</text>
+    <text fontSize="8" color="#aaaaaa">[R] Raise  [A] All-In</text>
+    <text fontSize="8" color="#aaaaaa">[Esc/P] Pause</text>
+    <text fontSize="8" color="#aaaaaa">XR: B/Y button to pause</text>
+    <text fontSize="9" color="#ffcc00" marginTop="4">HAND RANKINGS</text>
+    <text fontSize="7" color="#aaaaaa">Royal Flush > Straight Flush ></text>
+    <text fontSize="7" color="#aaaaaa">Four of a Kind > Full House ></text>
+    <text fontSize="7" color="#aaaaaa">Flush > Straight > Three of a Kind ></text>
+    <text fontSize="7" color="#aaaaaa">Two Pair > One Pair > High Card</text>
+  </container>
+  <text name="btn-help-back" fontSize="10" color="#ff666688" backgroundColor="#ff666622" padding="4" borderRadius="4" cursor="pointer">BACK</text>
+</container>

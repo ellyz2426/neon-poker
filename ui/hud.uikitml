@@ -1,0 +1,22 @@
+<container flexDirection="column" gap="3" padding="6" backgroundColor="#000a0f99" borderRadius="6" borderColor="#00ffff33" borderWidth="1">
+  <container flexDirection="row" gap="8">
+    <text fontSize="8" color="#00ffff88">CHIPS</text>
+    <text name="chips" fontSize="10" fontWeight="bold" color="#00ffff">$1000</text>
+    <text fontSize="8" color="#ffcc0088">POT</text>
+    <text name="pot" fontSize="10" fontWeight="bold" color="#ffcc00">$0</text>
+    <text name="round" fontSize="9" color="#33ff33">PREFLOP</text>
+  </container>
+  <container flexDirection="row" gap="8">
+    <text fontSize="8" color="#ff880088">BLINDS</text>
+    <text name="blinds" fontSize="9" color="#ff8800">$5/$10</text>
+    <text name="hand-num" fontSize="8" color="#aaaaaa">Hand #1</text>
+  </container>
+  <text name="action-log" fontSize="8" color="#ffffff88"></text>
+  <container flexDirection="column" gap="2" marginTop="2">
+    <text name="opp-0" fontSize="7" color="#ff6666"></text>
+    <text name="opp-1" fontSize="7" color="#ff9933"></text>
+    <text name="opp-2" fontSize="7" color="#66ff66"></text>
+    <text name="opp-3" fontSize="7" color="#6699ff"></text>
+    <text name="opp-4" fontSize="7" color="#cc66ff"></text>
+  </container>
+</container>

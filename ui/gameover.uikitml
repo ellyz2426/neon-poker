@@ -1,0 +1,9 @@
+<container flexDirection="column" alignItems="center" gap="6" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#00ffff44" borderWidth="1">
+  <text name="result-text" fontSize="20" fontWeight="bold" color="#ffcc00">GAME OVER</text>
+  <text name="final-chips" fontSize="12" color="#00ffff">Final Chips: $0</text>
+  <text name="hands-played" fontSize="10" color="#aaaaaa">Hands Played: 0</text>
+  <container flexDirection="column" gap="4" marginTop="6">
+    <text name="btn-play-again" fontSize="12" color="#33ff33" backgroundColor="#33ff3322" padding="6" borderRadius="4" borderColor="#33ff3366" borderWidth="1" cursor="pointer">PLAY AGAIN</text>
+    <text name="btn-go-title" fontSize="12" color="#aaaaaa" backgroundColor="#aaaaaa22" padding="6" borderRadius="4" borderColor="#aaaaaa66" borderWidth="1" cursor="pointer">MAIN MENU</text>
+  </container>
+</container>

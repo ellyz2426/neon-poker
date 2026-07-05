@@ -1,0 +1,7 @@
+<container flexDirection="column" alignItems="center" gap="8" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#ffaa0044" borderWidth="1">
+  <text fontSize="18" fontWeight="bold" color="#ffaa00">PAUSED</text>
+  <container flexDirection="column" gap="4">
+    <text name="btn-resume" fontSize="12" color="#33ff33" backgroundColor="#33ff3322" padding="6" borderRadius="4" borderColor="#33ff3366" borderWidth="1" cursor="pointer">RESUME</text>
+    <text name="btn-quit" fontSize="12" color="#ff4444" backgroundColor="#ff444422" padding="6" borderRadius="4" borderColor="#ff444466" borderWidth="1" cursor="pointer">QUIT TO MENU</text>
+  </container>
+</container>

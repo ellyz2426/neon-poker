@@ -1,0 +1,10 @@
+<container flexDirection="row" gap="6" padding="6" backgroundColor="#000a0fbb" borderRadius="6" borderColor="#00ffff44" borderWidth="1">
+  <container flexDirection="column" alignItems="center" gap="2">
+    <text fontSize="7" color="#00ffff88">YOUR HAND</text>
+    <container flexDirection="row" gap="4">
+      <text name="card1" fontSize="14" fontWeight="bold" color="#ffffff" backgroundColor="#111122" padding="4" borderRadius="4" borderColor="#00ffff66" borderWidth="1">--</text>
+      <text name="card2" fontSize="14" fontWeight="bold" color="#ffffff" backgroundColor="#111122" padding="4" borderRadius="4" borderColor="#00ffff66" borderWidth="1">--</text>
+    </container>
+    <text name="hand-name" fontSize="8" color="#ffcc00"></text>
+  </container>
+</container>

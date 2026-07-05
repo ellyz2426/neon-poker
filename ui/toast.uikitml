@@ -1,0 +1,3 @@
+<container flexDirection="row" alignItems="center" gap="4" padding="6" backgroundColor="#000a0fcc" borderRadius="6" borderColor="#ffcc0044" borderWidth="1">
+  <text name="toast-msg" fontSize="10" fontWeight="bold" color="#ffcc00"></text>
+</container>

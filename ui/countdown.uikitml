@@ -1,0 +1,3 @@
+<container flexDirection="column" alignItems="center" padding="12" backgroundColor="#000a0f88" borderRadius="8">
+  <text name="countdown-val" fontSize="36" fontWeight="bold" color="#00ffff">3</text>
+</container>

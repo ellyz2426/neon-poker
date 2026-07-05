@@ -1,0 +1,11 @@
+<container flexDirection="column" alignItems="center" gap="4" padding="12" backgroundColor="#000a0fcc" borderRadius="8" borderColor="#33ff3344" borderWidth="1">
+  <text fontSize="16" fontWeight="bold" color="#33ff33">STATISTICS</text>
+  <container flexDirection="column" gap="3">
+    <text name="stat-hands" fontSize="10" color="#cccccc">Hands Played: 0</text>
+    <text name="stat-wins" fontSize="10" color="#cccccc">Total Wins: 0</text>
+    <text name="stat-streak" fontSize="10" color="#cccccc">Best Streak: 0</text>
+    <text name="stat-level" fontSize="10" color="#ffcc00">Level: 1</text>
+    <text name="stat-xp" fontSize="10" color="#ffcc00">XP: 0/100</text>
+  </container>
+  <text name="btn-stats-back" fontSize="10" color="#ff666688" backgroundColor="#ff666622" padding="4" borderRadius="4" cursor="pointer">BACK</text>
+</container>
